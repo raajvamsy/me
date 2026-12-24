@@ -1,7 +1,6 @@
 export const site = {
   name: "Raaj Vamsy Rayavarapu",
-  description:
-    "Principal Engineer building developer platforms, and independent researcher working on learning systems and compression.",
+  description: "Principal Engineer building React Native platforms and AI agents.",
   email: "raajvamsy@gmail.com",
   github: "https://github.com/raajvamsy",
   linkedin: "https://www.linkedin.com/in/raajvamsy",

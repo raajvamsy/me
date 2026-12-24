@@ -1,17 +1,13 @@
 import type { NextConfig } from "next";
 
+// The old pages were folded into the home page; their links still arrive.
+const moved = ["work", "research", "blog", "docs"];
+
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
+  redirects: async () =>
+    moved.map((section) => ({ source: `/${section}/:path*`, destination: "/", permanent: false })),
 };
 
 export default nextConfig;

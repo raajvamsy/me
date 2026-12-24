@@ -1,160 +1,82 @@
-// Home page content. Every number and claim here comes from the resume or a work page.
+// Everything on the page. Every number and claim here also appears on the resume.
 
-export const impact = [
+export const numbers = [
   { value: "~150×", label: "faster bug turnaround" },
   { value: "5–7×", label: "faster feature delivery" },
   { value: "7×", label: "faster repeat builds" },
   { value: "3.5×", label: "faster live reload" },
 ];
 
-export const employers = ["WaveMaker", "Pramati Technologies", "Ingram Micro"];
+// Once a product is hosted, add its `href` and the name becomes a link.
+type Project = { name: string; status: string; what: string; href?: string };
 
-export const featured = {
-  href: "/work/platform#agentic-engineering-pipeline",
-  image: "/img/work/platform.webp",
-  title: "Agentic engineering pipeline",
-  summary:
-    "An end-to-end pipeline from issue ticket to a buildable reproduction project, automating spec generation, codebase ingestion, test generation and code generation. The QA team has since adopted the approach.",
-  metrics: [
-    { value: "~150×", label: "bug turnaround" },
-    { value: "5–7×", label: "feature delivery" },
-  ],
-};
-
-export const sideWork = [
+export const featured: Project[] = [
   {
-    href: "/work/web-preview",
-    image: "/img/work/web-preview.webp",
-    badge: "Performance",
-    title: "Web preview pipeline",
-    summary: "Rebuilt to fit a tight container memory limit.",
-    metrics: [
-      { value: "7×", label: "builds" },
-      { value: "3.5×", label: "reload" },
-      { value: "~½", label: "memory" },
-    ],
-    tags: [] as string[],
+    name: "MemoryLayer",
+    status: "Live",
+    what: "Memory for AI coding agents, built and launched solo. On npm and the MCP Registry.",
+    href: "https://memorylayer.in",
   },
   {
-    href: "/work/build-observability",
-    image: "/img/work/build-observability.webp",
-    badge: "Observability",
-    title: "Build observability and AI root-cause analysis",
-    summary: "Trustworthy build data, failures grouped by owner, and an agent that writes root-cause reports.",
-    metrics: [],
-    tags: ["MCP", "AI agent"],
+    name: "Five AI agent companies",
+    status: "Ongoing",
+    what: "Software, film, research, game and security teams of agents that share memory and ask a person before risky steps.",
+  },
+  {
+    name: "ChefQuest",
+    status: "Live",
+    what: "A generative-AI recipe product on Next.js and Supabase.",
+    href: "https://chefquest.in",
   },
 ];
 
-export const alsoWork = [
-  {
-    href: "/work/platform#image-to-code",
-    icon: "code",
-    title: "Image-to-code",
-    summary:
-      "Screenshot to platform markup, verified by re-rendering against the source. Now a standard way apps are built.",
-  },
-  {
-    href: "/work/platform#performance-diagnostics",
-    icon: "pulse",
-    title: "Performance diagnostics",
-    summary: "Runtime events synced with screen recordings: time to first interaction, API time and re-render cost.",
-  },
-  {
-    href: "/work/platform#expo-router-migration",
-    icon: "route",
-    title: "Expo Router migration",
-    summary: "Moved navigation across code generator and runtime, verified by running real generated apps end to end.",
-  },
-] as const;
+export const projects: Project[] = [
+  { name: "FlowCodex", status: "Completed", what: "Visual builder for automation workflows, with payments." },
+  { name: "CodeChat", status: "Completed", what: "Ask questions about a codebase, answered by a local model.", href: "https://github.com/raajvamsy/CodeChat" },
+  { name: "NovelGeneration", status: "Completed", what: "Characters live in a simulated world; a local model writes the story.", href: "https://github.com/raajvamsy/NovelGeneration" },
+  { name: "Hush", status: "Android", what: "Blocks ads and trackers on the phone itself." },
+  { name: "facewave", status: "Web", what: "Guests find every photo they appear in.", href: "https://facewave-tan.vercel.app" },
+  { name: "Plantopia", status: "Web", what: "Gamified AI plant care.", href: "https://plantopia-pwa-v3.vercel.app" },
+  { name: "FilmLayer", status: "Ongoing", what: "AI film studio that asks before each video generation." },
+  { name: "Live voice agent", status: "Ongoing", what: "Speech assistant you can interrupt mid-reply." },
+  { name: "Games and 3D", status: "Personal", what: "Godot games and simulations, a Blender spider rig, an origami engine." },
+];
 
 export const roles = [
   {
-    title: "Principal Engineer",
+    title: "Principal Engineer, WaveMaker",
     dates: "Apr 2025 – Present",
-    current: true,
     points: [
-      "Shares architecture and technical direction with the founding architect and team leads.",
-      "Built the agentic ticket-to-repro pipeline, image-to-code, build observability and performance diagnostics.",
-      "Re-architected web preview: 7× faster repeat builds, 3.5× faster live reload.",
+      "Built an agent pipeline from issue ticket to reproduction project, adopted by QA.",
+      "Originated the screenshot-to-code agent, now a standard way apps are built.",
+      "Re-architected web preview and built build observability with AI root-cause analysis.",
     ],
   },
   {
-    title: "Senior Software Development Engineer",
+    title: "Senior Software Development Engineer, WaveMaker",
     dates: "May 2022 – Apr 2025",
-    current: false,
-    points: [
-      "Founding engineer of the React Native platform team; built the codebase from inception.",
-      "Owned wm-reactnative-cli, Appchef, Expo integration and Web Preview end to end.",
-      "Covered QA and enterprise support early on, including onsite customer visits.",
-    ],
+    points: ["Founding engineer of the React Native platform team; owned CLI, build pipeline, Expo and web preview."],
   },
 ];
 
 export const earlier = [
-  {
-    dates: "Dec 2020 – Mar 2022",
-    title: "Freelance Software Developer",
-    note: "Flask, Django and Spring Boot backends, automation and OpenCV tools",
-  },
-  {
-    dates: "Apr 2019 – Nov 2020",
-    title: "Software Developer · Pramati",
-    note: "Enterprise mobile and web apps on the WaveMaker platform",
-  },
-  {
-    dates: "Jul 2018 – Dec 2018",
-    title: "Software Trainee · Ingram Micro",
-    note: "Warehouse desktop software in C# and ASP.NET MVC",
-  },
-  {
-    dates: "Mar 2017 – Jul 2018",
-    title: "Freelance Software Developer",
-    note: "Qt desktop applications and automation tools",
-  },
+  ["Freelance developer", "2020 – 2022"],
+  ["Software Developer, Pramati", "2019 – 2020"],
+  ["Software Trainee, Ingram Micro", "2018"],
+  ["Freelance developer", "2017 – 2018"],
 ];
 
-export const products = [
-  {
-    name: "ChefQuest",
-    icon: "utensils",
-    href: "https://chefquest.in",
-    domain: "chefquest.in",
-    badge: "Founder · 2025",
-    summary: "A generative-AI recipe product.",
-    tags: ["Next.js", "Supabase"],
-  },
-  {
-    name: "Plantopia",
-    icon: "sprout",
-    href: "/work/products",
-    domain: "Gamified plant care",
-    badge: "Project",
-    summary: "Camera capture, weather data and growth timelines.",
-    tags: ["Next.js", "Llama 4 vision"],
-  },
-] as const;
-
-export const researchResults = [
-  { value: "15 / 15", label: "lives where learned behaviour beat a newborn control", source: "The organism" },
-  { value: "4.92%", label: "smaller than JPEG XL effort 9 on 4K photos, lossless", source: "FFIC" },
-  { value: "25 / 27", label: "test files over 10 KB where FunnelZip beat the best standard tool", source: "FunnelZip" },
+export const research = [
+  { name: "rv", metric: "Own model", what: "Extrapolates number and sequence rules where small neural networks failed. Chat is not there yet." },
+  { name: "Living creature", metric: "1 of 3", what: "One learning agent across three simulated bodies: it survives fully in one so far." },
+  { name: "FFIC", metric: "−1.5%", what: "Lossless images smaller than JPEG XL (effort 9) on 20 photos, much slower." },
+  { name: "FunnelZip", metric: "24 / 27", what: "Test files of 10 KB and up where it beat the best compared compressor." },
+  { name: "WaveMind", metric: "< 1 ms", what: "To learn a sentence, with no training run." },
 ];
-
-// One short line per research line, keyed by its folder under content/research.
-export const researchBlurbs: Record<string, string> = {
-  organism: "One learning core across three bodies",
-  funnelbrain: "A non-LLM substrate and its limits",
-  wavemind: "Memory as wave geometry",
-  compression: "FFIC and FunnelZip",
-  memorylayer: "The research behind MemoryLayer",
-  trading: "No validated edge, reported as such",
-  "living-character": "Combining the lines above",
-};
 
 export const skills = [
-  ["Languages", ["TypeScript", "JavaScript", "Python", "Java", "C", "C++", "C#"]],
-  ["Mobile and web", ["React Native", "Expo", "Next.js", "Angular", "Spring Boot", "FastAPI", "Flask"]],
-  ["AI and data", ["LLM APIs", "MCP", "RAG", "Embeddings", "FAISS", "OpenCV", "Z3"]],
-  ["Infrastructure", ["Docker", "PostgreSQL", "Supabase", "MySQL", "Elasticsearch", "SQLite"]],
-] as const;
+  ["Mobile and web", "React Native, Expo, TypeScript, Next.js, Angular, Spring Boot"],
+  ["AI", "Agents, MCP, LLM APIs, RAG, embeddings, OpenCV"],
+  ["Backend and data", "Node, Python, PostgreSQL, Supabase, Docker, Cedar, OAuth"],
+  ["Also", "Java, C, C++, C#, Godot, Blender"],
+];
