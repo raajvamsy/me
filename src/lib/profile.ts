@@ -25,19 +25,20 @@ export const featured: Project[] = [
   {
     name: "ChefQuest",
     status: "Live",
-    what: "A generative-AI recipe product on Next.js and Supabase.",
+    what: "AI cooking helper: finds recipes from what you have, guides each step and checks a photo of the pan.",
     href: "https://chef-quest.vercel.app",
   },
 ];
 
 export const projects: Project[] = [
-  { name: "FlowCodex", status: "Completed", what: "Visual builder for automation workflows, with payments." },
+  { name: "FlowCodex", status: "Live", what: "Turns any public website into an API, a Google Sheet and change alerts, with no code.", href: "https://flow-codex-z9jg.vercel.app" },
+  { name: "Shapes", status: "Live", what: "Turns a logo or a word into a short animation built from small shapes.", href: "https://shapes-logo.vercel.app" },
+  { name: "Plantopia", status: "Web", what: "Names a plant or finds what is wrong from a photo, then writes a care plan for the local weather.", href: "https://plantopia-pwa-v3.vercel.app" },
   { name: "CodeChat", status: "Completed", what: "Ask questions about a codebase, answered by a local model.", href: "https://github.com/raajvamsy/CodeChat" },
-  { name: "NovelGeneration", status: "Completed", what: "Characters live in a simulated world; a local model writes the story.", href: "https://github.com/raajvamsy/NovelGeneration" },
+  { name: "NovelGeneration", status: "Being rebuilt", what: "Characters live in a simulated world; a local model writes the story.", href: "https://github.com/raajvamsy/NovelGeneration" },
   { name: "Hush", status: "Android", what: "Blocks ads and trackers on the phone itself." },
-  { name: "facewave", status: "Web", what: "Guests find every photo they appear in.", href: "https://facewave-tan.vercel.app" },
-  { name: "Plantopia", status: "Web", what: "Gamified AI plant care.", href: "https://plantopia-pwa-v3.vercel.app" },
-  { name: "FilmLayer", status: "Ongoing", what: "AI film studio that asks before each video generation." },
+  { name: "facewave", status: "In progress", what: "Wedding guests take one selfie and find the photos they are in." },
+  { name: "FilmLayer", status: "Being rebuilt", what: "AI film studio that asks before each video generation." },
   { name: "Live voice agent", status: "Ongoing", what: "Speech assistant you can interrupt mid-reply." },
   { name: "Games and 3D", status: "Personal", what: "Godot games and simulations, a Blender spider rig, an origami engine." },
 ];
