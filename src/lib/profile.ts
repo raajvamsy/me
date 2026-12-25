@@ -26,7 +26,7 @@ export const featured: Project[] = [
     name: "ChefQuest",
     status: "Live",
     what: "A generative-AI recipe product on Next.js and Supabase.",
-    href: "https://chefquest.in",
+    href: "https://chef-quest.vercel.app",
   },
 ];
 
